@@ -576,9 +576,9 @@
     {
      "original_first_line": "}",
      "copy_first_line": "",
-     "original_lines": 229,
+     "original_lines": 118,
      "copy_lines": 0,
-     "sha256": "92a18d85a12cc1b1",
+     "sha256": "faf391d5ded0c823",
      "reason": "[LLK][BH][MATMUL] Reuse direction fixed at init, asserted at call: the init programs the tile and throttled MOPs for the reuse direction (matmul_reuse_a<reuse_dir>) and the run computes it from the held operand (matmul_call_reuse_a). Every init records the direction it programmed (matmul_init_reuse_a, llk_matmul_forms.h), a reuse_dir 0 call runs that direction, and under LLK asserts every call also checks the direction its own ct_dim >= rt_dim picks against it."
     },
     {
